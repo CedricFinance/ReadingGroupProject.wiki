@@ -1,0 +1,1 @@
+[Rules](http://www.pearlgames.be/downloads/GINKGOPOLIS_RULES_ENG_30_08_12_LD.pdf)
